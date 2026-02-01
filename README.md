@@ -1,2 +1,2 @@
-# first_demo
+# git basic
 this is my first git repository
