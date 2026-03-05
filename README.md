@@ -1,2 +1,2 @@
 # git basic
-this is my first git repository
+Practice repository for learning git
